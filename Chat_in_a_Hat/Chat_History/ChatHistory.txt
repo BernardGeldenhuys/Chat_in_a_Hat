@@ -1,0 +1,28 @@
+hello 
+
+Data to write to the text file
+JJ: Hello
+JJ: How Are You?
+Data to write to the text file
+Data to write to the text file
+bye: what
+Data to write to the text file
+Data to write to the text file
+hi: hello
+bye: bye
+Data to write to the text file
+ybfvfrbf: hi
+Chat messages from user(s):
+Sam: 21:08: Hello
+Chat messages from user(s):
+Tom: 21:08: Hi
+Chat messages from user(s):
+Chat messages from user(s):
+Tom27: 23:08: Hello
+Don22: 23:08: Hi
+Tom27: 23:08: How are you?
+Don22: 23:08: I am good and you?
+Tom27: 23:08: 😎
+Don22: 23:08: 👌😎
+Chat messages from user(s):
+JJ: 23:08: Hello😎
