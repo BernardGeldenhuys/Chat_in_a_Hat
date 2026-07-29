@@ -44,7 +44,10 @@ namespace Chat_in_a_Hat
             }
              */ 
 
-            string filePath = @"C:\Users\Yajna.Baran\Desktop\ITEHA3_B33_Assement_Tygervalley_X32P2HVM8__bkn4qrjf5\Chat_in_a_Hat\Chat_in_a_Hat\Chat_History\ChatHistory.txt";
+            //Bernard
+            //string filePath = @"C:\Users\Yajna.Baran\Desktop\ITEHA3_B33_Assement_Tygervalley_X32P2HVM8__bkn4qrjf5\Chat_in_a_Hat\Chat_in_a_Hat\Chat_History\ChatHistory.txt";
+
+            string filePath = HttpContext.Current.Server.MapPath("~/App_Data/ChatHistory.txt");
 
             try
             {

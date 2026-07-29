@@ -127,10 +127,10 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Chatroom.aspx" />
-    <Content Include="Chat_History\ChatHistory.txt" />
+    <Content Include="App_Data\ChatHistory.txt" />
     <Content Include="Global.asax" />
     <Content Include="LoginPage.aspx" />
-    <Content Include="Logs\LogFile.txt" />
+    <Content Include="App_Data\LogFile.txt" />
     <Content Include="pic1ca.jpg" />
     <Content Include="pic1hp.jpg" />
     <Content Include="pic4ca.jpg" />
@@ -198,9 +198,10 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="App_Data\" />
     <Folder Include="Controllers\" />
     <Folder Include="Models\" />
+    <Folder Include="NOT USED\Chat_History\" />
+    <Folder Include="NOT USED\Logs\" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
