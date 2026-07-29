@@ -13,6 +13,14 @@ namespace Chat_in_a_Hat
         {
             routes.IgnoreRoute("{resource}.axd/{*pathInfo}");
 
+            // Enable attribute routing
+            // Root ("/") is handled by defaultDocument in Web.config → LoginPage.aspx
+            routes.MapPageRoute(
+                routeName: "Root",
+                routeUrl: "",
+                physicalFile: "~/LoginPage.aspx"
+            );
+
             routes.MapRoute(
                 name: "Default",
                 url: "{controller}/{action}/{id}",
