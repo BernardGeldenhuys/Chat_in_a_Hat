@@ -15,7 +15,7 @@
 <style >   
     
 body { 
-        background-image:url("pic1hp.jpg"); 
+        background-image:url("Pictures/pic1hp.jpg"); 
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;

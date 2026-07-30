@@ -131,11 +131,11 @@
     <Content Include="Global.asax" />
     <Content Include="LoginPage.aspx" />
     <Content Include="App_Data\LogFile.txt" />
-    <Content Include="pic1ca.jpg" />
-    <Content Include="pic1hp.jpg" />
-    <Content Include="pic4ca.jpg" />
-    <Content Include="pic5ca.jpg" />
-    <Content Include="pic6ca.jpg" />
+    <Content Include="NOT USED\Pictures\pic1ca.jpg" />
+    <Content Include="Pictures\pic1hp.jpg" />
+    <Content Include="Pictures\pic4ca.jpg" />
+    <Content Include="NOT USED\Pictures\pic5ca.jpg" />
+    <Content Include="NOT USED\Pictures\pic6ca.jpg" />
     <Content Include="RegistrationPage.aspx" />
     <Content Include="WelcomePage.aspx" />
     <None Include="NOT USED\Scripts\jquery-3.4.1.intellisense.js" />
@@ -150,7 +150,7 @@
   <ItemGroup>
     <Compile Include="App_Start\RouteConfig.cs" />
     <Compile Include="App_Start\WebApiConfig.cs" />
-    <Compile Include="ChatHub.cs" />
+    <Compile Include="Hubs\ChatHub.cs" />
     <Compile Include="Chatroom.aspx.cs">
       <DependentUpon>Chatroom.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>

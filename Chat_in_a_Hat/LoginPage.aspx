@@ -15,7 +15,7 @@ body {
     justify-content: center; 
     align-items: center; 
     min-height: 100vh; 
-    background-image:url("pic1hp.jpg"); 
+    background-image:url("Pictures/pic1hp.jpg"); 
     background-repeat: no-repeat;
     background-size: cover; 
     background-position: center;

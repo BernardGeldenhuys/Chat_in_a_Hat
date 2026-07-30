@@ -7,7 +7,7 @@
  <!--CSS code for the Welcome Page-->
 <style>
 body { 
-        background-image:url("pic1hp.jpg"); 
+        background-image:url("Pictures/pic1hp.jpg"); 
         height: 100vh;
         background-position: center;
         background-repeat: no-repeat;
