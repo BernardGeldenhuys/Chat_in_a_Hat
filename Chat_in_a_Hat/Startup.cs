@@ -37,11 +37,6 @@ namespace Chat_in_a_Hat
             }
             */
 
-
-
-
-
-
             //Configure Serilog to write to a text file 
             try
             {
