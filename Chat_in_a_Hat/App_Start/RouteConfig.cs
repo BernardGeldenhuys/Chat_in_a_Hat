@@ -18,7 +18,7 @@ namespace Chat_in_a_Hat
             routes.MapPageRoute(
                 routeName: "Root",
                 routeUrl: "",
-                physicalFile: "~/LoginPage.aspx"
+                physicalFile: "~/WelcomePage.aspx"
             );
 
             routes.MapRoute(
