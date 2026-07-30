@@ -127,30 +127,30 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Chatroom.aspx" />
-    <Content Include="Chat_History\ChatHistory.txt" />
+    <Content Include="App_Data\ChatHistory.txt" />
     <Content Include="Global.asax" />
     <Content Include="LoginPage.aspx" />
-    <Content Include="Logs\LogFile.txt" />
-    <Content Include="pic1ca.jpg" />
-    <Content Include="pic1hp.jpg" />
-    <Content Include="pic4ca.jpg" />
-    <Content Include="pic5ca.jpg" />
-    <Content Include="pic6ca.jpg" />
+    <Content Include="App_Data\LogFile.txt" />
+    <Content Include="NOT USED\Pictures\pic1ca.jpg" />
+    <Content Include="Pictures\pic1hp.jpg" />
+    <Content Include="Pictures\pic4ca.jpg" />
+    <Content Include="NOT USED\Pictures\pic5ca.jpg" />
+    <Content Include="NOT USED\Pictures\pic6ca.jpg" />
     <Content Include="RegistrationPage.aspx" />
     <Content Include="WelcomePage.aspx" />
-    <None Include="Scripts\jquery-3.4.1.intellisense.js" />
-    <Content Include="Scripts\jquery-3.4.1.js" />
+    <None Include="NOT USED\Scripts\jquery-3.4.1.intellisense.js" />
+    <Content Include="NOT USED\Scripts\jquery-3.4.1.js" />
     <Content Include="Scripts\jquery-3.4.1.min.js" />
-    <Content Include="Scripts\jquery-3.4.1.slim.js" />
-    <Content Include="Scripts\jquery-3.4.1.slim.min.js" />
-    <Content Include="Scripts\jquery.signalR-2.2.2.js" />
+    <Content Include="NOT USED\Scripts\jquery-3.4.1.slim.js" />
+    <Content Include="NOT USED\Scripts\jquery-3.4.1.slim.min.js" />
+    <Content Include="NOT USED\Scripts\jquery.signalR-2.2.2.js" />
     <Content Include="Scripts\jquery.signalR-2.2.2.min.js" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="App_Start\RouteConfig.cs" />
     <Compile Include="App_Start\WebApiConfig.cs" />
-    <Compile Include="ChatHub.cs" />
+    <Compile Include="Hubs\ChatHub.cs" />
     <Compile Include="Chatroom.aspx.cs">
       <DependentUpon>Chatroom.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -189,7 +189,7 @@
     <Content Include="Views\web.config" />
     <None Include="packages.config" />
     <Content Include="Scripts\jquery-3.4.1.min.map" />
-    <Content Include="Scripts\jquery-3.4.1.slim.min.map" />
+    <Content Include="NOT USED\Scripts\jquery-3.4.1.slim.min.map" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
@@ -198,9 +198,10 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="App_Data\" />
     <Folder Include="Controllers\" />
     <Folder Include="Models\" />
+    <Folder Include="NOT USED\Chat_History\" />
+    <Folder Include="NOT USED\Logs\" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>

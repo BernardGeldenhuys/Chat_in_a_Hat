@@ -9,7 +9,7 @@
     <style type="text/css">
         body {
 
-        background-image:url("pic4ca.jpg"); 
+        background-image:url("Pictures/pic4ca.jpg"); 
         height: 100vh;
         background-position: center;
         background-repeat: no-repeat;
