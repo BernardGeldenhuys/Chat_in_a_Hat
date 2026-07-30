@@ -138,6 +138,9 @@
     <Content Include="NOT USED\Pictures\pic5ca.jpg" />
     <Content Include="NOT USED\Pictures\pic6ca.jpg" />
     <Content Include="RegistrationPage.aspx" />
+    <Content Include="Database\Chat_in_the_Hat.db">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <None Include="packages.config" />
     <None Include="Scripts\jquery-3.4.1.intellisense.js" />
     <Content Include="Scripts\jquery-3.4.1.js" />
@@ -183,6 +186,7 @@
     <Compile Include="RegistrationPage.aspx.designer.cs">
       <DependentUpon>RegistrationPage.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Repositories\UserRepository.cs" />
     <Compile Include="Startup.cs" />
     <Compile Include="WelcomePage.aspx.cs">
       <DependentUpon>WelcomePage.aspx</DependentUpon>
@@ -206,7 +210,6 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Controllers\" />
-    <Folder Include="Database\" />
     <Folder Include="Models\" />
     <Folder Include="NOT USED\Chat_History\" />
     <Folder Include="NOT USED\Logs\" />
