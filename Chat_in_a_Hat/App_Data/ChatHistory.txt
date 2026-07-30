@@ -45,3 +45,10 @@ Chat messages from user(s):
 Chat messages from user(s):
 bernard: 11:07: sdfsdf
 bernard: 11:07: sdfsd
+Chat messages from user(s):
+Chat messages from user(s):
+Piet Pompies: 11:07: Hallo
+Jane Doe: 11:07: Hi
+Chat messages from user(s):
+Piet Pompies: 11:07: How are you?
+Jane Doe: 11:07: Doing ok and u?
